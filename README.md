@@ -1,4 +1,12 @@
-## Hi there 👋
+<h2>Hola a tod@s👋</h2>
+
+<p>Actualmente, me encuentro estudiando un grado de Desarrollo de Aplicaciones Multiplataforma en el IES Federica Montseny</p>
+
+<p>Tengo muchas ganas de seguir aprendiendo e ir creciendo día a día en el mundo de la programación</p>
+
+<p>Cualquier cosa, casi siempre estoy disponible, aunque no siempre </p>
+
+<p>Muchas gracias y que tengais un maravilloso día</p>
 
 <!--
 **cristianFuenlabrada/cristianFuenlabrada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
